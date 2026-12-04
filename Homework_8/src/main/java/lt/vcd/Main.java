@@ -27,8 +27,8 @@ class Student {
 public class Main {
     static void main(String[] args) {
         Student[] students = {
-                new Student("Renata", 99),
-                new Student("Zenonas", 95),
+                new Student("Marta", 82),
+                new Student("Jonas", 95),
                 new Student("Ieva", 71),
                 new Student("Tomas", 88)
         };
